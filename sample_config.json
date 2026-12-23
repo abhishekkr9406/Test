@@ -1,6 +1,6 @@
 {
   "app": "sample-upload",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "enabled": true,
-  "tags": ["test", "githelper", "upload"]
+  "tags": ["test", "githelper", "upload", "updated"]
 }

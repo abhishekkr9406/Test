@@ -1,2 +1,0 @@
-This file intentionally has spaces in its filename to verify GitHelper selective staging and push.
-Line 2: Test content for upload.

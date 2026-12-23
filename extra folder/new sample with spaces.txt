@@ -1,0 +1,2 @@
+New nested test file with spaces in both folder name and file name.
+Ready to stage and push via GitHelper!
